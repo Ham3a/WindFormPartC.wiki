@@ -3,7 +3,7 @@
 # Tasks 5.3, 5.4, 5.5, 5.6 and 5.7
 ![](https://github.com/Ham3a/WindFormPartC/blob/master/DerekWindowsFormsPartC/Images/Screenshots/PigAndCopter.PNG)
 # Tasks 6.1 6.2
-https://github.com/Ham3a/WindFormPartC/blob/master/DerekWindowsFormsPartC/Images/Screenshots/Tasks%206.1%206.2%20Graphic.PNG
+![]https://github.com/Ham3a/WindFormPartC/blob/master/DerekWindowsFormsPartC/Images/Screenshots/Tasks%206.1%206.2%20Graphic.PNG
 # Task 6.3
 ![](https://github.com/Ham3a/WindFormPartC/blob/master/DerekWindowsFormsPartC/Images/Screenshots/Task%206.3%20Graphic.PNG)
 # Task 6.4
